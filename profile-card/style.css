@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #EAD7C0;
+}
+
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 370px;
+  width: 100%;
+  background: #F5E6D3;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36%;
+  width: 100%;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(135deg, #C56A2D, #E89A5B);
+}
+
+.image {
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background: #C56A2D;
+  padding: 4px;
+  margin-bottom: 10px;
+}
+
+.profile-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.text-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #8B4513;
+  letter-spacing: 1px;
+}
+
+.job {
+  font-size: 14px;
+  color: #5a3b1e;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+
+.media-buttons {
+  display: flex;
+  margin-top: 15px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  margin: 0 6px;
+  background: #C56A2D;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.link:hover {
+  background: #E89A5B;
+}
+
+
+.buttons {
+  display: flex;
+  margin-top: 20px;
+}
+
+.button {
+  background: #C56A2D;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 22px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #E89A5B;
+}
+
+
+.analytics {
+  display: flex;
+  margin-top: 25px;
+}
+
+.data {
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  color: #5a3b1e;
+  border-right: 2px solid #d8c3aa;
+}
+
+.data i {
+  margin-right: 5px;
+}
+
+.data:last-child {
+  border-right: none;
+}
+
+
+
+
+
+
+
+
+
